@@ -1,0 +1,43 @@
+{
+  "conversation_id": "8b5feb776b7a4ef3a5c0a5743e1ea458",
+  "created_at": 1775719017,
+  "updated_at": 1775719017,
+  "language": "en",
+  "turns": [
+    {
+      "ts": 1775719017,
+      "role": "user",
+      "content": "Yeah.",
+      "content_en": "Yeah.",
+      "stage": "greeting",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 2.048,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775719017,
+      "role": "assistant",
+      "content": "I'm calling to discuss how Kotak Securities can assist you with digital account opening. Is this a good time for you to talk?",
+      "content_en": "I'm calling to discuss how Kotak Securities can assist you with digital account opening. Is this a good time for you to talk?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 333,
+            "completion_tokens": 26,
+            "total_tokens": 359
+          }
+        },
+        "cost_usd": {
+          "llm": 6.6e-05,
+          "tts_estimated": 0.001875,
+          "turn_estimated_total": 0.001941
+        },
+        "rag_used": true
+      }
+    }
+  ]
+}

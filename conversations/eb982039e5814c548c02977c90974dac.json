@@ -1,0 +1,194 @@
+{
+  "conversation_id": "eb982039e5814c548c02977c90974dac",
+  "created_at": 1775728158,
+  "updated_at": 1775728279,
+  "language": "hi",
+  "turns": [
+    {
+      "ts": 1775728158,
+      "role": "assistant",
+      "content": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "content_en": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "stage": "greeting",
+      "metadata": {
+        "type": "opening"
+      }
+    },
+    {
+      "ts": 1775728180,
+      "role": "user",
+      "content": "प्रस्तुत्रूब दाईज़ेव। प्रस्तुत्रूब दाईज़ेव।",
+      "content_en": "प्रस्तुत्रूब दाईज़ेव। प्रस्तुत्रूब दाईज़ेव।",
+      "stage": "greeting",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775728180,
+      "role": "assistant",
+      "content": "Main aapko Kotak Securities se call kar rahi hoon kyunki humare paas aapke liye ek naya investment plan hai jo aapke financial goals ko achieve karne mein madad kar sakta hai. Kya aap abhi baat karne ke liye available hain?",
+      "content_en": "Main aapko Kotak Securities se call kar rahi hoon kyunki humare paas aapke liye ek naya investment plan hai jo aapke financial goals ko achieve karne mein madad kar sakta hai. Kya aap abhi baat karne ke liye available hain?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 399,
+            "completion_tokens": 64,
+            "total_tokens": 463
+          }
+        },
+        "cost_usd": {
+          "llm": 9.8e-05,
+          "tts_estimated": 0.003345,
+          "turn_estimated_total": 0.003443
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775728207,
+      "role": "user",
+      "content": "Thank you.",
+      "content_en": "Thank you.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775728207,
+      "role": "assistant",
+      "content": "Kya aap abhi baat karne ke liye available hain?",
+      "content_en": "Kya aap abhi baat karne ke liye available hain?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 474,
+            "completion_tokens": 16,
+            "total_tokens": 490
+          }
+        },
+        "cost_usd": {
+          "llm": 8.1e-05,
+          "tts_estimated": 0.000705,
+          "turn_estimated_total": 0.000786
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775728223,
+      "role": "user",
+      "content": "आवेलिबल",
+      "content_en": "आवेलिबल",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775728223,
+      "role": "assistant",
+      "content": "Main aapko batana chahti hoon ki main Kotak Securities se Sneha bol rahi hoon. Hum aapko ek naya investment plan offer karna chahte hain jo aapke liye beneficial ho sakta hai. Kya aap abhi iske baare mein baat kar sakte hain?",
+      "content_en": "Main aapko batana chahti hoon ki main Kotak Securities se Sneha bol rahi hoon. Hum aapko ek naya investment plan offer karna chahte hain jo aapke liye beneficial ho sakta hai. Kya aap abhi iske baare mein baat kar sakte hain?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 397,
+            "completion_tokens": 70,
+            "total_tokens": 467
+          }
+        },
+        "cost_usd": {
+          "llm": 0.000102,
+          "tts_estimated": 0.003375,
+          "turn_estimated_total": 0.003477
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775728259,
+      "role": "user",
+      "content": "I'll see you then.",
+      "content_en": "I'll see you then.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 2.389,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775728259,
+      "role": "assistant",
+      "content": "Kya aap abhi baat kar sakte hain ya main kisi aur samay pe call karoon?",
+      "content_en": "Kya aap abhi baat kar sakte hain ya main kisi aur samay pe call karoon?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 454,
+            "completion_tokens": 23,
+            "total_tokens": 477
+          }
+        },
+        "cost_usd": {
+          "llm": 8.2e-05,
+          "tts_estimated": 0.001065,
+          "turn_estimated_total": 0.001147
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775728279,
+      "role": "user",
+      "content": "अभी बात कर रही है पता है",
+      "content_en": "अभी बात कर रही है पता है",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 3.755,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775728279,
+      "role": "assistant",
+      "content": "Main aapko batana chahti hoon ki main Kotak Securities se call kar rahi hoon. Hum aapko apne naye investment plans ke baare mein batana chahte hain. Kya aap abhi iske liye samay nikaal sakte hain?",
+      "content_en": "Main aapko batana chahti hoon ki main Kotak Securities se call kar rahi hoon. Hum aapko apne naye investment plans ke baare mein batana chahte hain. Kya aap abhi iske liye samay nikaal sakte hain?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 411,
+            "completion_tokens": 62,
+            "total_tokens": 473
+          }
+        },
+        "cost_usd": {
+          "llm": 9.9e-05,
+          "tts_estimated": 0.00294,
+          "turn_estimated_total": 0.003039
+        },
+        "rag_used": true
+      }
+    }
+  ],
+  "current_stage": "purpose_of_call"
+}

@@ -1,0 +1,78 @@
+{
+  "conversation_id": "2f6f2844be5d491c99a04f91dbf383cb",
+  "created_at": 1775727099,
+  "updated_at": 1775727136,
+  "language": "hi",
+  "turns": [
+    {
+      "ts": 1775727099,
+      "role": "assistant",
+      "content": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "content_en": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "stage": "greeting",
+      "metadata": {
+        "type": "opening"
+      }
+    },
+    {
+      "ts": 1775727121,
+      "role": "user",
+      "content": "सोली",
+      "content_en": "Solely",
+      "stage": "greeting",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775727121,
+      "role": "assistant",
+      "content": "मैं कोटक सिक्योरिटीज के साथ कुछ रोमांचक अवसरों पर चर्चा करने के लिए कॉल कर रहा हूँ। क्या आपके लिए कॉल जारी रखने का यह अच्छा समय है?",
+      "content_en": "I'm calling to discuss some exciting opportunities with Kotak Securities. Is this a good time for you to proceed with the call?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 381,
+            "completion_tokens": 25,
+            "total_tokens": 406
+          }
+        },
+        "cost_usd": {
+          "llm": 7.2e-05,
+          "tts_estimated": 0.001965,
+          "turn_estimated_total": 0.002037
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775727136,
+      "role": "user",
+      "content": "Bye.",
+      "content_en": "Bye.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai",
+        "end_call_requested": true
+      }
+    },
+    {
+      "ts": 1775727136,
+      "role": "assistant",
+      "content": "खुशी हुई कि मैं मदद कर सका। अब मैं कॉल समाप्त कर रहा हूँ। आपका दिन शुभ हो।",
+      "content_en": "Glad I could help. I'll end the call now. Have a good day.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "type": "closing",
+        "end_call": true
+      }
+    }
+  ],
+  "current_stage": "purpose_of_call"
+}

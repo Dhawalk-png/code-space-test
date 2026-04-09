@@ -1,0 +1,54 @@
+{
+  "conversation_id": "d7bf0780428c492392316af00fe18b72",
+  "created_at": 1775728637,
+  "updated_at": 1775728663,
+  "language": "en",
+  "turns": [
+    {
+      "ts": 1775728637,
+      "role": "assistant",
+      "content": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "content_en": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "stage": "greeting",
+      "metadata": {
+        "type": "opening"
+      }
+    },
+    {
+      "ts": 1775728663,
+      "role": "user",
+      "content": "Yes, yes.",
+      "content_en": "Yes, yes.",
+      "stage": "greeting",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775728663,
+      "role": "assistant",
+      "content": "Great, thank you for confirming. I'm calling to discuss some exciting investment opportunities that we have at Kotak Securities. Is this a good time for you to proceed with the conversation?",
+      "content_en": "Great, thank you for confirming. I'm calling to discuss some exciting investment opportunities that we have at Kotak Securities. Is this a good time for you to proceed with the conversation?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 382,
+            "completion_tokens": 36,
+            "total_tokens": 418
+          }
+        },
+        "cost_usd": {
+          "llm": 7.9e-05,
+          "tts_estimated": 0.00285,
+          "turn_estimated_total": 0.002929
+        },
+        "rag_used": true
+      }
+    }
+  ],
+  "current_stage": "purpose_of_call"
+}

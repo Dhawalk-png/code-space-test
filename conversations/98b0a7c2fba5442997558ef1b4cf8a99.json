@@ -1,0 +1,474 @@
+{
+  "conversation_id": "98b0a7c2fba5442997558ef1b4cf8a99",
+  "created_at": 1775725450,
+  "updated_at": 1775725766,
+  "language": "en",
+  "turns": [
+    {
+      "ts": 1775725450,
+      "role": "assistant",
+      "content": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "content_en": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "stage": "greeting",
+      "metadata": {
+        "type": "opening"
+      }
+    },
+    {
+      "ts": 1775725473,
+      "role": "user",
+      "content": "Yes. Yes.",
+      "content_en": "Yes. Yes.",
+      "stage": "greeting",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 7.424,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725473,
+      "role": "assistant",
+      "content": "Great, Dhawal. I'm calling to discuss some investment opportunities that might interest you. Is this a good time to talk?",
+      "content_en": "Great, Dhawal. I'm calling to discuss some investment opportunities that might interest you. Is this a good time to talk?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 379,
+            "completion_tokens": 25,
+            "total_tokens": 404
+          }
+        },
+        "cost_usd": {
+          "llm": 7.2e-05,
+          "tts_estimated": 0.001815,
+          "turn_estimated_total": 0.001887
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725492,
+      "role": "user",
+      "content": "Yes, this is a good time to talk about it.",
+      "content_en": "Yes, this is a good time to talk about it.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 6.827,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725492,
+      "role": "assistant",
+      "content": "Thank you, Dhawal. Before we proceed, could you please confirm if you have the Kotak Neo app open on your device?",
+      "content_en": "Thank you, Dhawal. Before we proceed, could you please confirm if you have the Kotak Neo app open on your device?",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 412,
+            "completion_tokens": 27,
+            "total_tokens": 439
+          }
+        },
+        "cost_usd": {
+          "llm": 7.8e-05,
+          "tts_estimated": 0.001695,
+          "turn_estimated_total": 0.001773
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725512,
+      "role": "user",
+      "content": "Why should I invest in mutual funds?",
+      "content_en": "Why should I invest in mutual funds?",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 6.229,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725512,
+      "role": "assistant",
+      "content": "Mutual funds offer diversification, professional management, and the potential for growth over time. They can be a convenient way to invest in a variety of assets without needing to manage each investment individually.",
+      "content_en": "Mutual funds offer diversification, professional management, and the potential for growth over time. They can be a convenient way to invest in a variety of assets without needing to manage each investment individually.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 430,
+            "completion_tokens": 38,
+            "total_tokens": 468
+          }
+        },
+        "cost_usd": {
+          "llm": 8.7e-05,
+          "tts_estimated": 0.00327,
+          "turn_estimated_total": 0.003357
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725536,
+      "role": "user",
+      "content": "Yeah, last week.",
+      "content_en": "Yeah, last week.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 2.987,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725536,
+      "role": "assistant",
+      "content": "Thank you for sharing that. Are you new to investing, or do you have some experience with mutual funds or other investments?",
+      "content_en": "Thank you for sharing that. Are you new to investing, or do you have some experience with mutual funds or other investments?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 437,
+            "completion_tokens": 25,
+            "total_tokens": 462
+          }
+        },
+        "cost_usd": {
+          "llm": 8.1e-05,
+          "tts_estimated": 0.00186,
+          "turn_estimated_total": 0.001941
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725560,
+      "role": "user",
+      "content": "And.",
+      "content_en": "And.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725560,
+      "role": "assistant",
+      "content": "Great! Could you tell me a bit more about your experience with investments? Are you more focused on long-term investments like mutual funds, or do you also engage in short-term trading activities?",
+      "content_en": "Great! Could you tell me a bit more about your experience with investments? Are you more focused on long-term investments like mutual funds, or do you also engage in short-term trading activities?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 415,
+            "completion_tokens": 38,
+            "total_tokens": 453
+          }
+        },
+        "cost_usd": {
+          "llm": 8.5e-05,
+          "tts_estimated": 0.00294,
+          "turn_estimated_total": 0.003025
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725587,
+      "role": "user",
+      "content": "I don't want to engage in any kind of activities at all right now. Guide me so that I can start.",
+      "content_en": "I don't want to engage in any kind of activities at all right now. Guide me so that I can start.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725587,
+      "role": "assistant",
+      "content": "Thank you for sharing that. Since you're looking to start, are you interested in learning more about mutual funds or IPOs as a beginner? This will help me guide you better.",
+      "content_en": "Thank you for sharing that. Since you're looking to start, are you interested in learning more about mutual funds or IPOs as a beginner? This will help me guide you better.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 443,
+            "completion_tokens": 36,
+            "total_tokens": 479
+          }
+        },
+        "cost_usd": {
+          "llm": 8.8e-05,
+          "tts_estimated": 0.00258,
+          "turn_estimated_total": 0.002668
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725611,
+      "role": "user",
+      "content": "What do you recommend?",
+      "content_en": "What do you recommend?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.021,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725611,
+      "role": "assistant",
+      "content": "If you're new to investing, mutual funds can be a good starting point as they offer diversification and professional management. Would you like more information on how mutual funds work?",
+      "content_en": "If you're new to investing, mutual funds can be a good starting point as they offer diversification and professional management. Would you like more information on how mutual funds work?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 461,
+            "completion_tokens": 33,
+            "total_tokens": 494
+          }
+        },
+        "cost_usd": {
+          "llm": 8.9e-05,
+          "tts_estimated": 0.00279,
+          "turn_estimated_total": 0.002879
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725641,
+      "role": "user",
+      "content": "Okay, third vote. I am 32 right now. What kind of behind you suggest to me?",
+      "content_en": "Okay, third vote. I am 32 right now. What kind of behind you suggest to me?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725641,
+      "role": "assistant",
+      "content": "Thank you for sharing your age. To better understand your needs, could you tell me if you have any prior experience with investing or trading?",
+      "content_en": "Thank you for sharing your age. To better understand your needs, could you tell me if you have any prior experience with investing or trading?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 438,
+            "completion_tokens": 28,
+            "total_tokens": 466
+          }
+        },
+        "cost_usd": {
+          "llm": 8.2e-05,
+          "tts_estimated": 0.00213,
+          "turn_estimated_total": 0.002213
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725664,
+      "role": "user",
+      "content": "That's what I'm saying, 22 years old, I have a very specific plan for me.",
+      "content_en": "That's what I'm saying, 22 years old, I have a very specific plan for me.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725664,
+      "role": "assistant",
+      "content": "Based on your age and if you're looking for a specific plan, we have a variety of investment options tailored for young investors like you. Are you interested in long-term investments, or are you looking for something more short-term and flexible?",
+      "content_en": "Based on your age and if you're looking for a specific plan, we have a variety of investment options tailored for young investors like you. Are you interested in long-term investments, or are you looking for something more short-term and flexible?",
+      "stage": "plan_pitch",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 465,
+            "completion_tokens": 47,
+            "total_tokens": 512
+          }
+        },
+        "cost_usd": {
+          "llm": 9.8e-05,
+          "tts_estimated": 0.003705,
+          "turn_estimated_total": 0.003803
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725692,
+      "role": "user",
+      "content": "What do you recommend?",
+      "content_en": "What do you recommend?",
+      "stage": "plan_pitch",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725692,
+      "role": "assistant",
+      "content": "For someone who is 22, I recommend considering a mix of equity mutual funds and direct equity investments. These options can offer growth potential over the long term. Would you like more details on how these plans work?",
+      "content_en": "For someone who is 22, I recommend considering a mix of equity mutual funds and direct equity investments. These options can offer growth potential over the long term. Would you like more details on how these plans work?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 466,
+            "completion_tokens": 43,
+            "total_tokens": 509
+          }
+        },
+        "cost_usd": {
+          "llm": 9.6e-05,
+          "tts_estimated": 0.0033,
+          "turn_estimated_total": 0.003396
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725725,
+      "role": "user",
+      "content": "Okay. What is the reason? Why are you calling?",
+      "content_en": "Okay. What is the reason? Why are you calling?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725725,
+      "role": "assistant",
+      "content": "I'm calling to understand your investing or trading profile better, so we can recommend suitable investment options for you. Are you new to investing, or do you have some experience?",
+      "content_en": "I'm calling to understand your investing or trading profile better, so we can recommend suitable investment options for you. Are you new to investing, or do you have some experience?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 439,
+            "completion_tokens": 34,
+            "total_tokens": 473
+          }
+        },
+        "cost_usd": {
+          "llm": 8.6e-05,
+          "tts_estimated": 0.00273,
+          "turn_estimated_total": 0.002816
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725747,
+      "role": "user",
+      "content": "Okay, hi, I'm new.",
+      "content_en": "Okay, hi, I'm new.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 6.656,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725747,
+      "role": "assistant",
+      "content": "Great, thank you for sharing that. As a new investor, are you interested in learning more about long-term investments, or are you looking to explore short-term trading opportunities?",
+      "content_en": "Great, thank you for sharing that. As a new investor, are you interested in learning more about long-term investments, or are you looking to explore short-term trading opportunities?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 433,
+            "completion_tokens": 35,
+            "total_tokens": 468
+          }
+        },
+        "cost_usd": {
+          "llm": 8.6e-05,
+          "tts_estimated": 0.00273,
+          "turn_estimated_total": 0.002816
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775725766,
+      "role": "user",
+      "content": "Thank you. Bye. Bye.",
+      "content_en": "Thank you. Bye. Bye.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 2.987,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775725766,
+      "role": "assistant",
+      "content": "Thank you for your time, Dhawal. If you have any questions in the future, feel free to reach out. Have a great day!",
+      "content_en": "Thank you for your time, Dhawal. If you have any questions in the future, feel free to reach out. Have a great day!",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 434,
+            "completion_tokens": 29,
+            "total_tokens": 463
+          }
+        },
+        "cost_usd": {
+          "llm": 8.2e-05,
+          "tts_estimated": 0.001725,
+          "turn_estimated_total": 0.001808
+        },
+        "rag_used": true
+      }
+    }
+  ],
+  "current_stage": "customer_profiling"
+}

@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kotak Securities — Local AI Call</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0f172a; color: #f1f5f9;
+      min-height: 100vh; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; padding: 1rem;
+    }
+    .card {
+      width: 100%; max-width: 480px;
+      background: #1e293b; border-radius: 1.25rem;
+      padding: 2rem 1.75rem; text-align: center;
+      box-shadow: 0 24px 64px rgba(0,0,0,0.5);
+    }
+    .avatar {
+      width: 84px; height: 84px; border-radius: 50%;
+      background: linear-gradient(135deg, #10b981, #3b82f6);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 2.2rem; margin: 0 auto 1rem;
+    }
+    .name  { font-size: 1.4rem; font-weight: 700; margin-bottom: 0.2rem; }
+    .sub   { font-size: 0.85rem; color: #64748b; margin-bottom: 1.25rem; }
+
+    /* Badge */
+    .badge {
+      display: inline-block; padding: 0.2rem 0.65rem;
+      background: #052e16; color: #34d399;
+      border-radius: 999px; font-size: 0.72rem; font-weight: 600;
+      letter-spacing: 0.04em; margin-bottom: 1.1rem;
+    }
+
+    /* Phase pill */
+    .pill {
+      display: inline-flex; align-items: center; gap: 0.45rem;
+      padding: 0.35rem 1rem; border-radius: 999px;
+      font-size: 0.85rem; font-weight: 600; margin-bottom: 1.25rem;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 50%; }
+    .p-idle        { background:#1e293b; color:#64748b; }
+    .p-idle .dot   { background:#475569; }
+    .p-busy        { background:#2d1f06; color:#fbbf24; }
+    .p-busy .dot   { background:#d97706; animation: blink .8s infinite; }
+    .p-recording   { background:#4c0519; color:#fda4af; }
+    .p-recording .dot { background:#e11d48; animation: blink .5s infinite; }
+    .p-thinking    { background:#1e1a2e; color:#a78bfa; }
+    .p-thinking .dot { background:#7c3aed; animation: blink 1s infinite; }
+    .p-speaking    { background:#052e16; color:#34d399; }
+    .p-speaking .dot { background:#059669; animation: blink 1.2s infinite; }
+    @keyframes blink {
+      0%,100%{opacity:1;transform:scale(1)} 50%{opacity:.3;transform:scale(1.6)}
+    }
+
+    /* Last said */
+    .last-said {
+      background: rgba(255,255,255,0.05); border-radius: 0.7rem;
+      padding: 0.75rem 1rem; font-size: 0.92rem; color: #cbd5e1;
+      line-height: 1.5; min-height: 3.2rem; text-align: left;
+      margin-bottom: 1.25rem;
+    }
+
+    /* Settings */
+    .settings { display: flex; gap: 0.6rem; justify-content: center; margin-bottom: 1.1rem; flex-wrap: wrap; }
+    select {
+      background: #0f172a; color: #f1f5f9;
+      border: 1px solid #334155; border-radius: 0.5rem;
+      padding: 0.4rem 0.7rem; font-size: 0.85rem; cursor: pointer;
+    }
+
+    /* Buttons */
+    .btn {
+      padding: 0.7rem 2rem; border-radius: 999px;
+      border: none; font-size: 0.95rem; font-weight: 700;
+      cursor: pointer; transition: opacity .15s, transform .1s;
+      margin: 0.25rem;
+    }
+    .btn:active { transform: scale(0.96); }
+    .btn:disabled { opacity: .4; cursor: not-allowed; }
+    .btn-start { background: #22c55e; color: #fff; }
+    .btn-end   { background: #ef4444; color: #fff; }
+    .btn-stop-speak { background: #475569; color: #f1f5f9; font-size: 0.82rem; padding: 0.4rem 1rem; }
+
+    /* Error */
+    .err {
+      background: #7f1d1d; color: #fca5a5;
+      border-radius: 0.5rem; padding: 0.6rem 0.9rem;
+      font-size: 0.85rem; margin-bottom: 0.8rem; display: none;
+      text-align: left; white-space: pre-wrap;
+    }
+
+    /* Transcript log */
+    .log {
+      margin-top: 1.25rem; max-height: 240px; overflow-y: auto;
+      text-align: left;
+    }
+    .log::-webkit-scrollbar { width: 4px; }
+    .log::-webkit-scrollbar-thumb { background: #334155; border-radius: 2px; }
+    .bubble {
+      padding: 0.48rem 0.8rem; border-radius: 0.65rem;
+      margin-bottom: 0.4rem; font-size: 0.84rem; line-height: 1.45;
+    }
+    .b-agent { background: rgba(16,185,129,.15); color: #6ee7b7; }
+    .b-user  { background: rgba(255,255,255,.07); color: #e2e8f0; }
+    .b-err   { background: rgba(239,68,68,.12); color: #fca5a5; }
+
+    /* Setup hint */
+    .hint {
+      font-size: 0.76rem; color: #475569; margin-top: 0.9rem; line-height: 1.6;
+    }
+    .hint code {
+      font-family: monospace; background: #0f172a;
+      padding: 0.1rem 0.4rem; border-radius: 0.3rem; color: #7dd3fc;
+    }
+  </style>
+</head>
+<body>
+<div class="card">
+  <div class="avatar">🤖</div>
+  <div class="name">Kotak Securities</div>
+  <div class="sub">AI Voice Agent — Fully Local</div>
+  <div class="badge">⚡ Local Whisper + TinyLlama GGUF + System TTS — No API Keys</div>
+
+  <div id="err" class="err"></div>
+
+  <!-- ── Waiting screen ── -->
+  <div id="waiting">
+    <div class="settings">
+      <select id="lang">
+        <option value="en" selected>English</option>
+        <option value="hi">Hinglish (Hindi)</option>
+        <option value="ur">Urdish (Urdu)</option>
+        <option value="bn">Bengali</option>
+        <option value="te">Telugu</option>
+        <option value="mr">Marathi</option>
+        <option value="ta">Tamil</option>
+        <option value="gu">Gujarati</option>
+        <option value="kn">Kannada</option>
+        <option value="ml">Malayalam</option>
+        <option value="pa">Punjabi</option>
+      </select>
+    </div>
+    <button class="btn btn-start" onclick="startCall()">📞 &nbsp;Start Call</button>
+    <p class="hint">
+      First call auto-downloads TinyLlama GGUF (~638 MB) + Whisper base (~145 MB).<br>
+      No API keys needed — runs fully on-device.
+    </p>
+  </div>
+
+  <!-- ── Active call screen ── -->
+  <div id="active" style="display:none">
+    <div class="pill p-busy" id="pill">
+      <span class="dot"></span><span id="pill-label">Starting…</span>
+    </div>
+    <div class="last-said" id="last-said">&nbsp;</div>
+
+    <!-- Language picker visible during the call so user can switch mid-conversation -->
+    <div style="margin-bottom:0.9rem;">
+      <select id="lang-live" onchange="switchLang(this.value)" style="font-size:0.8rem;padding:0.3rem 0.6rem;">
+        <option value="en">English</option>
+        <option value="hi">Hindi</option>
+        <option value="ur">Urdu</option>
+        <option value="bn">Bengali</option>
+        <option value="te">Telugu</option>
+        <option value="mr">Marathi</option>
+        <option value="ta">Tamil</option>
+        <option value="gu">Gujarati</option>
+        <option value="kn">Kannada</option>
+        <option value="ml">Malayalam</option>
+        <option value="pa">Punjabi</option>
+      </select>
+    </div>
+
+    <button class="btn btn-stop-speak" onclick="interruptBot()" id="interrupt-btn" style="display:none">
+      ✋ Interrupt
+    </button>
+    <button class="btn btn-end" onclick="endCall()">🔴 &nbsp;End Call</button>
+
+    <div class="log" id="log"></div>
+  </div>
+</div>
+
+<script>
+// ── Language config ─────────────────────────────────────────────────────────
+// BCP-47 codes for SpeechRecognition
+const LANG_SR = {
+  en: 'en-IN', hi: 'hi-IN', ur: 'ur-IN', bn: 'bn-IN',
+  te: 'te-IN', mr: 'mr-IN', ta: 'ta-IN', gu: 'gu-IN',
+  kn: 'kn-IN', ml: 'ml-IN', pa: 'pa-IN',
+};
+// Primary language tag used to match TTS voices
+const LANG_TTS = {
+  en: 'en', hi: 'hi', ur: 'ur', bn: 'bn',
+  te: 'te', mr: 'mr', ta: 'ta', gu: 'gu',
+  kn: 'kn', ml: 'ml', pa: 'pa',
+};
+
+// ── State ──────────────────────────────────────────────────────────────────
+let callActive  = false;
+let isSpeaking  = false;
+let lang        = 'en';
+let history     = [];      // [{role:'assistant'|'user', content:'...'}]
+function getDefaultBackendUrl() {
+  const { protocol, hostname, port } = window.location;
+
+  // Local browser/devcontainer access.
+  if (
+    hostname === 'localhost' ||
+    hostname === '127.0.0.1' ||
+    hostname === '0.0.0.0'
+  ) {
+    return `${protocol}//${hostname}:8000`;
+  }
+
+  // GitHub Codespaces forwarded URLs look like <name>-8501.<domain>.
+  if (hostname.includes('-8501.')) {
+    return `${protocol}//${hostname.replace('-8501.', '-8000.')}`;
+  }
+
+  // If already on backend port/page, stay on same origin.
+  if (port === '8000' || hostname.includes('-8000.')) {
+    return `${protocol}//${window.location.host}`;
+  }
+
+  return `${protocol}//${hostname}:8000`;
+}
+
+const DEFAULT_BACKEND_URL = getDefaultBackendUrl();
+let API_BASE = (window.BACKEND_URL || DEFAULT_BACKEND_URL).replace(/\/$/, '');
+
+function candidateBackendUrls() {
+  const { protocol, hostname, host } = window.location;
+  const set = new Set();
+
+  if (window.BACKEND_URL) set.add(String(window.BACKEND_URL).replace(/\/$/, ''));
+  set.add(API_BASE);
+
+  if (hostname.includes('-8501.')) {
+    set.add(`${protocol}//${host.replace('-8501.', '-8000.')}`);
+  }
+
+  set.add(`${protocol}//${host}`);
+  set.add(`${protocol}//${hostname}:8000`);
+  set.add('http://127.0.0.1:8000');
+  set.add('http://localhost:8000');
+
+  return Array.from(set).filter(Boolean);
+}
+
+async function fetchWithBackendFallback(path, init) {
+  const tried = new Set();
+  const candidates = [API_BASE, ...candidateBackendUrls()];
+  let lastError = null;
+
+  for (const base of candidates) {
+    const normalized = String(base || '').replace(/\/$/, '');
+    if (!normalized || tried.has(normalized)) continue;
+    tried.add(normalized);
+
+    try {
+      const response = await fetch(`${normalized}${path}`, init);
+      API_BASE = normalized;
+      return response;
+    } catch (error) {
+      lastError = error;
+    }
+  }
+
+  throw lastError || new Error('Failed to reach backend');
+}
+
+// ── DOM helpers ───────────────────────────────────────────────────────────
+function showErr(msg) {
+  const el = document.getElementById('err');
+  el.textContent = msg;
+  el.style.display = msg ? 'block' : 'none';
+}
+
+function addBubble(role, text) {
+  if (!text.trim()) return;
+  const d = document.createElement('div');
+  d.className = 'bubble ' + (role === 'agent' ? 'b-agent' : role === 'err' ? 'b-err' : 'b-user');
+  d.textContent = (role === 'agent' ? '🤖  ' : role === 'err' ? '⚠️  ' : '🧑  ') + text;
+  const log = document.getElementById('log');
+  log.appendChild(d);
+  log.scrollTop = log.scrollHeight;
+}
+
+function setLastSaid(text) {
+  document.getElementById('last-said').textContent = text || '\u00a0';
+}
+
+const PHASES = {
+  busy:      { label: 'Please wait…',  cls: 'p-busy'      },
+  recording: { label: 'Recording…',   cls: 'p-recording'  },
+  thinking:  { label: 'Thinking…',    cls: 'p-thinking'   },
+  speaking:  { label: 'Bot Speaking', cls: 'p-speaking'   },
+  idle:      { label: 'Listening…',   cls: 'p-idle'       },
+};
+
+function setPhase(p) {
+  const pill  = document.getElementById('pill');
+  const label = document.getElementById('pill-label');
+  const cfg   = PHASES[p] || PHASES.idle;
+  pill.className = 'pill ' + cfg.cls;
+  label.textContent = cfg.label;
+
+  const intBtn   = document.getElementById('interrupt-btn');
+  intBtn.style.display = (p === 'speaking') ? 'inline-block' : 'none';
+}
+
+function showActive() {
+  document.getElementById('waiting').style.display = 'none';
+  document.getElementById('active').style.display  = 'block';
+}
+
+function showWaiting() {
+  document.getElementById('waiting').style.display = 'block';
+  document.getElementById('active').style.display  = 'none';
+}
+
+// ── TTS (browser Web Speech API — system voices, fully local) ────────────
+function speak(text) {
+  return new Promise(resolve => {
+    window.speechSynthesis.cancel();
+    if (!text) { resolve(); return; }
+    const utt   = new SpeechSynthesisUtterance(text);
+    utt.rate    = 0.92;
+    utt.pitch   = 1.05;
+    utt.lang    = LANG_SR[lang] || 'en-IN';
+
+    const voices    = window.speechSynthesis.getVoices();
+    const langTag   = LANG_TTS[lang] || 'en';
+
+    // 1. Prefer a voice matching the selected language
+    let voice = voices.find(v => v.lang.startsWith(langTag) &&
+      /female|woman|girl|zira|samantha|victoria|karen|moira|fiona/i.test(v.name));
+    // 2. Any voice for this language
+    if (!voice) voice = voices.find(v => v.lang.startsWith(langTag));
+    // 3. Fallback: any female English voice
+    if (!voice) voice = voices.find(v =>
+      /female|woman|girl|zira|samantha|victoria|karen|moira|fiona/i.test(v.name));
+    if (voice) utt.voice = voice;
+
+    isSpeaking  = true;
+    utt.onend   = () => { isSpeaking = false; resolve(); };
+    utt.onerror = () => { isSpeaking = false; resolve(); };
+    window.speechSynthesis.speak(utt);
+  });
+}
+
+function interruptBot() {
+  window.speechSynthesis.cancel();
+  isSpeaking = false;
+  startAutoListen();
+}
+
+// ── Call lifecycle ────────────────────────────────────────────────────────
+async function startCall() {
+  lang = document.getElementById('lang').value;
+  document.getElementById('lang-live').value = lang;  // sync mid-call picker
+  showErr('');
+  showActive();
+  setPhase('busy');
+  callActive = true;
+  history    = [];
+
+  const fd = new FormData();
+  fd.append('lang', lang);
+
+  try {
+    const resp = await fetchWithBackendFallback('/local/start', { method: 'POST', body: fd });
+    const raw = await resp.text();
+    let data;
+    try { data = JSON.parse(raw); }
+    catch {
+      showErr('Backend returned invalid response on call start. Please check backend logs and retry.');
+      showWaiting();
+      callActive = false;
+      return;
+    }
+
+    if (!resp.ok) {
+      showErr('Backend error on call start: HTTP ' + resp.status);
+      showWaiting();
+      callActive = false;
+      return;
+    }
+
+    if (data.error) {
+      showErr('Model error: ' + data.error + '\n\nTinyLlama GGUF downloads automatically on first start (~638 MB).');
+      showWaiting();
+      callActive = false;
+      return;
+    }
+    const opening = data.reply;
+    addBubble('agent', opening);
+    setLastSaid(opening);
+    history.push({ role: 'assistant', content: opening });
+    setPhase('speaking');
+    await speak(opening);
+    startAutoListen();
+  } catch (e) {
+    showErr('Connection failed: ' + e.message);
+    showWaiting();
+    callActive = false;
+  }
+}
+
+function endCall() {
+  window.speechSynthesis.cancel();
+  callActive = false;
+  isSpeaking = false;
+  history    = [];
+  stopAutoListen();
+  showWaiting();
+  showErr('');
+  document.getElementById('log').innerHTML = '';
+  setLastSaid('');
+}
+
+function autoEndCall() {
+  window.speechSynthesis.cancel();
+  callActive = false;
+  isSpeaking = false;
+  history    = [];
+  stopAutoListen();
+  showWaiting();
+  showErr('');
+}
+
+// ── VAD auto-listen via browser SpeechRecognition (no API key, instant) ─────
+let recognition     = null;
+let recognitionLive = false;
+
+function startAutoListen() {
+  if (!callActive || isSpeaking) return;
+  setPhase('idle');
+
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  if (!SR) {
+    showErr('Your browser does not support SpeechRecognition. Use Chrome or Edge.');
+    return;
+  }
+
+  recognition = new SR();
+  recognition.continuous    = false;
+  recognition.interimResults = true;
+  recognition.lang          = LANG_SR[lang] || 'en-IN';
+
+  recognition.onstart = () => { recognitionLive = true; setPhase('idle'); };
+
+  recognition.onresult = (e) => {
+    const result = e.results[e.results.length - 1];
+    const transcript = result[0].transcript.trim();
+    if (result.isFinal && transcript) {
+      recognition.stop();
+      recognitionLive = false;
+      setPhase('thinking');
+      sendTurn(transcript);
+    } else if (!result.isFinal) {
+      setPhase('recording');
+      setLastSaid('You: ' + transcript + '…');
+    }
+  };
+
+  recognition.onerror = (e) => {
+    recognitionLive = false;
+    if (e.error === 'no-speech') { startAutoListen(); return; }
+    if (e.error === 'aborted')   { return; }
+    showErr('Speech recognition error: ' + e.error);
+  };
+
+  recognition.onend = () => {
+    recognitionLive = false;
+    // Only restart if we didn't get a final result (e.g. silence timeout)
+    if (callActive && !isSpeaking) startAutoListen();
+  };
+
+  try { recognition.start(); }
+  catch(_) { /* already started */ }
+}
+
+function stopAutoListen() {
+  if (recognition) { try { recognition.abort(); } catch(_){} recognition = null; }
+  recognitionLive = false;
+}
+
+// ── Mid-call language switch ──────────────────────────────────────────────
+function switchLang(newLang) {
+  if (!callActive) return;
+  lang = newLang;
+  // Restart recognition with new BCP-47 language code
+  if (recognitionLive || recognition) {
+    stopAutoListen();
+    // Small delay so the abort completes before starting new SR
+    setTimeout(() => { if (callActive && !isSpeaking) startAutoListen(); }, 200);
+  }
+  addBubble('agent', `[Language switched to ${document.getElementById('lang-live').options[document.getElementById('lang-live').selectedIndex].text}]`);
+}
+
+// ── Turn: text → TinyLlama → TTS ─────────────────────────────────────────
+async function sendTurn(userText) {
+  showErr('');
+  const fd = new FormData();
+  fd.append('text',    userText);
+  fd.append('lang',    lang);
+  fd.append('history', JSON.stringify(history));
+
+  const controller = new AbortController();
+  const timeout    = setTimeout(() => controller.abort(), 90000);
+
+  try {
+    const resp = await fetchWithBackendFallback('/local/text-turn', { method: 'POST', body: fd, signal: controller.signal });
+    clearTimeout(timeout);
+    const raw = await resp.text();
+    let data;
+    try { data = JSON.parse(raw); }
+    catch { showErr('Server returned unexpected response. Backend may be overloaded.'); startAutoListen(); return; }
+
+    if (data.error && !data.transcript) {
+      addBubble('err', data.error);
+      showErr(data.error);
+      setPhase('idle');
+      return;
+    }
+
+    const shouldEndCall = Boolean(data.end_call);
+
+    if (data.transcript) {
+      addBubble('user', data.transcript);
+      setLastSaid('You: ' + data.transcript);
+      history.push({ role: 'user', content: data.transcript });
+    }
+
+    if (data.reply) {
+      addBubble('agent', data.reply);
+      setLastSaid('Sneha: ' + data.reply);
+      history.push({ role: 'assistant', content: data.reply });
+      setPhase('speaking');
+      await speak(data.reply);
+    }
+
+    if (shouldEndCall) {
+      autoEndCall();
+      return;
+    }
+
+    startAutoListen();
+  } catch (e) {
+    clearTimeout(timeout);
+    if (e.name === 'AbortError') {
+      showErr('Request timed out (>90s). The model is still loading or server is busy — try again.');
+    } else {
+      showErr('Network error: ' + e.message);
+    }
+    startAutoListen();
+  }
+}
+
+// Pre-load voices (some browsers need a trigger)
+window.speechSynthesis.getVoices();
+window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices();
+</script>
+</body>
+</html>

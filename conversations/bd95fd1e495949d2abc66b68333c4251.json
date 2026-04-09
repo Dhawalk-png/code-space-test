@@ -1,0 +1,30 @@
+{
+  "conversation_id": "bd95fd1e495949d2abc66b68333c4251",
+  "created_at": 1775726918,
+  "updated_at": 1775726918,
+  "language": "en",
+  "turns": [
+    {
+      "ts": 1775726918,
+      "role": "user",
+      "content": "I am satisfied with the call, you can end it now",
+      "content_en": "I am satisfied with the call, you can end it now",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "end_call_requested": true
+      }
+    },
+    {
+      "ts": 1775726918,
+      "role": "assistant",
+      "content": "Glad I could help. I'll end the call now. Have a good day.",
+      "content_en": "Glad I could help. I'll end the call now. Have a good day.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "type": "closing",
+        "end_call": true
+      }
+    }
+  ],
+  "current_stage": "purpose_of_call"
+}

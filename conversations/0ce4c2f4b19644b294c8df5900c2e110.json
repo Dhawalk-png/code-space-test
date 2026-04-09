@@ -1,0 +1,40 @@
+{
+  "conversation_id": "0ce4c2f4b19644b294c8df5900c2e110",
+  "created_at": 1775727427,
+  "updated_at": 1775727427,
+  "language": "hi",
+  "turns": [
+    {
+      "ts": 1775727427,
+      "role": "user",
+      "content": "haan mujhe samajh gaya, ab aage batao",
+      "content_en": "haan mujhe samajh gaya, ab aage batao",
+      "stage": "purpose_of_call",
+      "metadata": {}
+    },
+    {
+      "ts": 1775727427,
+      "role": "assistant",
+      "content": "Bilkul, aap Kotak Neo app open kijiye.",
+      "content_en": "Bilkul, aap Kotak Neo app open kijiye.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "fake",
+            "prompt_tokens": 0,
+            "completion_tokens": 0,
+            "total_tokens": 0
+          }
+        },
+        "cost_usd": {
+          "llm": 0.0,
+          "tts_estimated": 0.00057,
+          "turn_estimated_total": 0.00057
+        },
+        "rag_used": false
+      }
+    }
+  ],
+  "current_stage": "purpose_of_call"
+}

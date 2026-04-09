@@ -1,0 +1,11 @@
+[server]
+headless = true
+maxUploadSize = 200
+enableWebsocketCompression = false
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = true
+toolbarMode = "minimal"

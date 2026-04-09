@@ -1,0 +1,333 @@
+{
+  "conversation_id": "2b8250b4c648493eb61a68458a16e333",
+  "created_at": 1775718775,
+  "updated_at": 1775719002,
+  "language": "en",
+  "turns": [
+    {
+      "ts": 1775718775,
+      "role": "assistant",
+      "content": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "content_en": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "stage": "greeting",
+      "metadata": {
+        "type": "opening"
+      }
+    },
+    {
+      "ts": 1775718794,
+      "role": "user",
+      "content": "Yes, tell me.",
+      "content_en": "Yes, tell me.",
+      "stage": "greeting",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 6.656,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775718794,
+      "role": "assistant",
+      "content": "Thank you for confirming, Dhawal. I'm calling to discuss some investment opportunities that might interest you. Is this a good time to talk?",
+      "content_en": "Thank you for confirming, Dhawal. I'm calling to discuss some investment opportunities that might interest you. Is this a good time to talk?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 397,
+            "completion_tokens": 28,
+            "total_tokens": 425
+          }
+        },
+        "cost_usd": {
+          "llm": 7.6e-05,
+          "tts_estimated": 0.0021,
+          "turn_estimated_total": 0.002176
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775718815,
+      "role": "user",
+      "content": "Yes, this is a good time to talk.",
+      "content_en": "Yes, this is a good time to talk.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775718815,
+      "role": "assistant",
+      "content": "Great! Before we proceed, may I know if you have the Kotak Neo app open on your device?",
+      "content_en": "Great! Before we proceed, may I know if you have the Kotak Neo app open on your device?",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 426,
+            "completion_tokens": 22,
+            "total_tokens": 448
+          }
+        },
+        "cost_usd": {
+          "llm": 7.7e-05,
+          "tts_estimated": 0.001305,
+          "turn_estimated_total": 0.001382
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775718837,
+      "role": "user",
+      "content": "Before you start explaining, what is this mutual fund, this API? I'm not aware of it.",
+      "content_en": "Before you start explaining, what is this mutual fund, this API? I'm not aware of it.",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775718837,
+      "role": "assistant",
+      "content": "A mutual fund is an investment vehicle that pools money from multiple investors to purchase securities like stocks, bonds, or other assets. An API, or Application Programming Interface, is a set of tools and protocols that allows different software applications to communicate with each other.",
+      "content_en": "A mutual fund is an investment vehicle that pools money from multiple investors to purchase securities like stocks, bonds, or other assets. An API, or Application Programming Interface, is a set of tools and protocols that allows different software applications to communicate with each other.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 441,
+            "completion_tokens": 51,
+            "total_tokens": 492
+          }
+        },
+        "cost_usd": {
+          "llm": 9.7e-05,
+          "tts_estimated": 0.004395,
+          "turn_estimated_total": 0.004492
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775718871,
+      "role": "user",
+      "content": "This is too difficult. Can you explain, like, as I am a 10 year old?",
+      "content_en": "This is too difficult. Can you explain, like, as I am a 10 year old?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.021,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775718871,
+      "role": "assistant",
+      "content": "Sure! A mutual fund is like a big piggy bank where lots of people put their money together. Then, a team of experts uses that money to buy pieces of different companies, like buying toys from a toy store. Everyone who put money in the piggy bank shares the toys. An API is like a bridge that helps different computer programs talk to each other and share information.",
+      "content_en": "Sure! A mutual fund is like a big piggy bank where lots of people put their money together. Then, a team of experts uses that money to buy pieces of different companies, like buying toys from a toy store. Everyone who put money in the piggy bank shares the toys. An API is like a bridge that helps different computer programs talk to each other and share information.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 494,
+            "completion_tokens": 77,
+            "total_tokens": 571
+          }
+        },
+        "cost_usd": {
+          "llm": 0.00012,
+          "tts_estimated": 0.005505,
+          "turn_estimated_total": 0.005625
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775718907,
+      "role": "user",
+      "content": "What is the MTF?",
+      "content_en": "What is the MTF?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 6.997,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775718907,
+      "role": "assistant",
+      "content": "MTF stands for Margin Trading Facility. It allows you to buy more stocks than you can afford by borrowing money from the broker. It's like getting a loan to buy more toys, but you have to pay it back later.",
+      "content_en": "MTF stands for Margin Trading Facility. It allows you to buy more stocks than you can afford by borrowing money from the broker. It's like getting a loan to buy more toys, but you have to pay it back later.",
+      "stage": "plan_pitch",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 492,
+            "completion_tokens": 45,
+            "total_tokens": 537
+          }
+        },
+        "cost_usd": {
+          "llm": 0.000101,
+          "tts_estimated": 0.00309,
+          "turn_estimated_total": 0.003191
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775718934,
+      "role": "user",
+      "content": "And what is the SDP?",
+      "content_en": "And what is the SDP?",
+      "stage": "plan_pitch",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775718934,
+      "role": "assistant",
+      "content": "SDP stands for Systematic Deposit Plan. It allows you to invest a fixed amount regularly in a deposit, similar to a recurring deposit, helping you build savings over time.",
+      "content_en": "SDP stands for Systematic Deposit Plan. It allows you to invest a fixed amount regularly in a deposit, similar to a recurring deposit, helping you build savings over time.",
+      "stage": "plan_pitch",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 463,
+            "completion_tokens": 35,
+            "total_tokens": 498
+          }
+        },
+        "cost_usd": {
+          "llm": 9e-05,
+          "tts_estimated": 0.002565,
+          "turn_estimated_total": 0.002655
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775718959,
+      "role": "user",
+      "content": "SDP, SIP. What is SIP?",
+      "content_en": "SDP, SIP. What is SIP?",
+      "stage": "plan_pitch",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775718959,
+      "role": "assistant",
+      "content": "SIP stands for Systematic Investment Plan. It allows you to invest a fixed amount regularly in mutual funds, helping you build wealth over time through disciplined investing.",
+      "content_en": "SIP stands for Systematic Investment Plan. It allows you to invest a fixed amount regularly in mutual funds, helping you build wealth over time through disciplined investing.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 446,
+            "completion_tokens": 32,
+            "total_tokens": 478
+          }
+        },
+        "cost_usd": {
+          "llm": 8.6e-05,
+          "tts_estimated": 0.00261,
+          "turn_estimated_total": 0.002696
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775718983,
+      "role": "user",
+      "content": "Thank you.",
+      "content_en": "Thank you.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775718983,
+      "role": "assistant",
+      "content": "You're welcome! If you have any more questions or need assistance, feel free to ask.",
+      "content_en": "You're welcome! If you have any more questions or need assistance, feel free to ask.",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 434,
+            "completion_tokens": 18,
+            "total_tokens": 452
+          }
+        },
+        "cost_usd": {
+          "llm": 7.6e-05,
+          "tts_estimated": 0.00126,
+          "turn_estimated_total": 0.001336
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775719002,
+      "role": "user",
+      "content": "I don't know, I don't have any queries, are you cold?",
+      "content_en": "I don't know, I don't have any queries, are you cold?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775719002,
+      "role": "assistant",
+      "content": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "content_en": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "stage": "customer_profiling",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 418,
+            "completion_tokens": 20,
+            "total_tokens": 438
+          }
+        },
+        "cost_usd": {
+          "llm": 7.5e-05,
+          "tts_estimated": 0.001275,
+          "turn_estimated_total": 0.00135
+        },
+        "rag_used": true
+      }
+    }
+  ]
+}

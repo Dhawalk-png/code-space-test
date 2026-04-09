@@ -1,0 +1,439 @@
+{
+  "conversation_id": "89555eb1209a45ea85299b5a58a439db",
+  "created_at": 1775726288,
+  "updated_at": 1775726545,
+  "language": "en",
+  "turns": [
+    {
+      "ts": 1775726288,
+      "role": "assistant",
+      "content": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "content_en": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "stage": "greeting",
+      "metadata": {
+        "type": "opening"
+      }
+    },
+    {
+      "ts": 1775726310,
+      "role": "user",
+      "content": "Yes.",
+      "content_en": "Yes.",
+      "stage": "greeting",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726310,
+      "role": "assistant",
+      "content": "Great, Dhawal. I'm calling to discuss some exciting investment opportunities with Kotak Securities. Is this a good time for you to proceed with the conversation?",
+      "content_en": "Great, Dhawal. I'm calling to discuss some exciting investment opportunities with Kotak Securities. Is this a good time for you to proceed with the conversation?",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 380,
+            "completion_tokens": 31,
+            "total_tokens": 411
+          }
+        },
+        "cost_usd": {
+          "llm": 7.6e-05,
+          "tts_estimated": 0.002415,
+          "turn_estimated_total": 0.002491
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726335,
+      "role": "user",
+      "content": "Yes.",
+      "content_en": "Yes.",
+      "stage": "purpose_of_call",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726335,
+      "role": "assistant",
+      "content": "Thank you. Could you please confirm if you have the Kotak Neo app downloaded and open on your device?",
+      "content_en": "Thank you. Could you please confirm if you have the Kotak Neo app downloaded and open on your device?",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 407,
+            "completion_tokens": 22,
+            "total_tokens": 429
+          }
+        },
+        "cost_usd": {
+          "llm": 7.4e-05,
+          "tts_estimated": 0.001515,
+          "turn_estimated_total": 0.001589
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726355,
+      "role": "user",
+      "content": "Yes, I have downloaded.",
+      "content_en": "Yes, I have downloaded.",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726355,
+      "role": "assistant",
+      "content": "Great! Please open the Kotak Neo app, and let me know once you have it open so we can continue.",
+      "content_en": "Great! Please open the Kotak Neo app, and let me know once you have it open so we can continue.",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 402,
+            "completion_tokens": 24,
+            "total_tokens": 426
+          }
+        },
+        "cost_usd": {
+          "llm": 7.5e-05,
+          "tts_estimated": 0.001425,
+          "turn_estimated_total": 0.0015
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726376,
+      "role": "user",
+      "content": "Thank you for listening.",
+      "content_en": "Thank you for listening.",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726376,
+      "role": "assistant",
+      "content": "You're welcome! Let me know once the app is open, and we'll proceed from there.",
+      "content_en": "You're welcome! Let me know once the app is open, and we'll proceed from there.",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 425,
+            "completion_tokens": 18,
+            "total_tokens": 443
+          }
+        },
+        "cost_usd": {
+          "llm": 7.5e-05,
+          "tts_estimated": 0.001185,
+          "turn_estimated_total": 0.00126
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726394,
+      "role": "user",
+      "content": "Yes, that happens, what is the next step?",
+      "content_en": "Yes, that happens, what is the next step?",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726394,
+      "role": "assistant",
+      "content": "Great! Please confirm if you have the Kotak Neo app downloaded and open.",
+      "content_en": "Great! Please confirm if you have the Kotak Neo app downloaded and open.",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 423,
+            "completion_tokens": 16,
+            "total_tokens": 439
+          }
+        },
+        "cost_usd": {
+          "llm": 7.3e-05,
+          "tts_estimated": 0.00108,
+          "turn_estimated_total": 0.001153
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726412,
+      "role": "user",
+      "content": "It's open, what to do next?",
+      "content_en": "It's open, what to do next?",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726412,
+      "role": "assistant",
+      "content": "Perfect! Please ensure you're logged in, and then let me know so I can guide you to the next step.",
+      "content_en": "Perfect! Please ensure you're logged in, and then let me know so I can guide you to the next step.",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 430,
+            "completion_tokens": 23,
+            "total_tokens": 453
+          }
+        },
+        "cost_usd": {
+          "llm": 7.8e-05,
+          "tts_estimated": 0.00147,
+          "turn_estimated_total": 0.001548
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726433,
+      "role": "user",
+      "content": "Yes, I'm logged in. What is the next step?",
+      "content_en": "Yes, I'm logged in. What is the next step?",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.96,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726433,
+      "role": "assistant",
+      "content": "Great! Now, please navigate to the 'Invest' section in the app. Let me know once you're there.",
+      "content_en": "Great! Now, please navigate to the 'Invest' section in the app. Let me know once you're there.",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 421,
+            "completion_tokens": 23,
+            "total_tokens": 444
+          }
+        },
+        "cost_usd": {
+          "llm": 7.7e-05,
+          "tts_estimated": 0.00141,
+          "turn_estimated_total": 0.001487
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726456,
+      "role": "user",
+      "content": "Bye. Bye.",
+      "content_en": "Bye. Bye.",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 1.792,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726456,
+      "role": "assistant",
+      "content": "If you have any questions or need further assistance, feel free to reach out. Have a great day!",
+      "content_en": "If you have any questions or need further assistance, feel free to reach out. Have a great day!",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 421,
+            "completion_tokens": 21,
+            "total_tokens": 442
+          }
+        },
+        "cost_usd": {
+          "llm": 7.6e-05,
+          "tts_estimated": 0.001425,
+          "turn_estimated_total": 0.001501
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726472,
+      "role": "user",
+      "content": "What is this mutual fund, tell me?",
+      "content_en": "What is this mutual fund, tell me?",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 4.779,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726472,
+      "role": "assistant",
+      "content": "I can help with that. Mutual funds are investment vehicles that pool money from multiple investors to purchase a diversified portfolio of stocks, bonds, or other securities. If you have any specific questions about mutual funds or need assistance with the Kotak Neo app, please let me know.",
+      "content_en": "I can help with that. Mutual funds are investment vehicles that pool money from multiple investors to purchase a diversified portfolio of stocks, bonds, or other securities. If you have any specific questions about mutual funds or need assistance with the Kotak Neo app, please let me know.",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 408,
+            "completion_tokens": 55,
+            "total_tokens": 463
+          }
+        },
+        "cost_usd": {
+          "llm": 9.4e-05,
+          "tts_estimated": 0.00435,
+          "turn_estimated_total": 0.004444
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726501,
+      "role": "user",
+      "content": "What details do I have to fill in the Kotec Neo app?",
+      "content_en": "What details do I have to fill in the Kotec Neo app?",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 5.717,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726501,
+      "role": "assistant",
+      "content": "To assist you with that, could you please confirm if you have the Kotak Neo app downloaded and open on your device?",
+      "content_en": "To assist you with that, could you please confirm if you have the Kotak Neo app downloaded and open on your device?",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 459,
+            "completion_tokens": 25,
+            "total_tokens": 484
+          }
+        },
+        "cost_usd": {
+          "llm": 8.4e-05,
+          "tts_estimated": 0.001725,
+          "turn_estimated_total": 0.001809
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726521,
+      "role": "user",
+      "content": "It's open in my device, what details I have to fill in?",
+      "content_en": "It's open in my device, what details I have to fill in?",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 6.485,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726521,
+      "role": "assistant",
+      "content": "Great! Since you have the app open, you will need to fill in your personal details such as your name, contact information, and any other required fields to proceed with your account setup.",
+      "content_en": "Great! Since you have the app open, you will need to fill in your personal details such as your name, contact information, and any other required fields to proceed with your account setup.",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 450,
+            "completion_tokens": 38,
+            "total_tokens": 488
+          }
+        },
+        "cost_usd": {
+          "llm": 9e-05,
+          "tts_estimated": 0.00282,
+          "turn_estimated_total": 0.00291
+        },
+        "rag_used": true
+      }
+    },
+    {
+      "ts": 1775726545,
+      "role": "user",
+      "content": "I think that's all I can say at this point. Thank you. Thank you.",
+      "content_en": "I think that's all I can say at this point. Thank you. Thank you.",
+      "stage": "app_download_check",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 8.107,
+        "stt_provider": "openai"
+      }
+    },
+    {
+      "ts": 1775726545,
+      "role": "assistant",
+      "content": "Thank you for your time, Dhawal. If you have any more questions or need further assistance, feel free to reach out. Have a great day!",
+      "content_en": "Thank you for your time, Dhawal. If you have any more questions or need further assistance, feel free to reach out. Have a great day!",
+      "stage": "app_download_check",
+      "metadata": {
+        "usage": {
+          "llm": {
+            "model": "gpt-4o",
+            "prompt_tokens": 466,
+            "completion_tokens": 31,
+            "total_tokens": 497
+          }
+        },
+        "cost_usd": {
+          "llm": 8.8e-05,
+          "tts_estimated": 0.001995,
+          "turn_estimated_total": 0.002083
+        },
+        "rag_used": true
+      }
+    }
+  ],
+  "current_stage": "app_download_check"
+}

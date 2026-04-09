@@ -1,0 +1,43 @@
+{
+  "conversation_id": "211d1380e7f74cc6b2bfeddb1563be3f",
+  "created_at": 1775728131,
+  "updated_at": 1775728149,
+  "language": "en",
+  "turns": [
+    {
+      "ts": 1775728131,
+      "role": "assistant",
+      "content": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "content_en": "Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Dhawal?",
+      "stage": "greeting",
+      "metadata": {
+        "type": "opening"
+      }
+    },
+    {
+      "ts": 1775728149,
+      "role": "user",
+      "content": "Okay, bye bye.",
+      "content_en": "Okay, bye bye.",
+      "stage": "greeting",
+      "metadata": {
+        "source": "local_audio_turn",
+        "audio_seconds": 3.157,
+        "stt_provider": "openai",
+        "end_call_requested": true
+      }
+    },
+    {
+      "ts": 1775728149,
+      "role": "assistant",
+      "content": "Glad I could help. I'll end the call now. Have a good day.",
+      "content_en": "Glad I could help. I'll end the call now. Have a good day.",
+      "stage": "greeting",
+      "metadata": {
+        "type": "closing",
+        "end_call": true
+      }
+    }
+  ],
+  "current_stage": "greeting"
+}

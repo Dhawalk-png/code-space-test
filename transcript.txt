@@ -1,0 +1,135 @@
+DIY Calling Script – (Digital account opening) | Kotak Securities
+
+=== GREETING ===
+Agent: Good Morning, this is Sneha calling from Kotak Securities. Am I speaking with Mr/Ms. Dhawal?
+[May I speak with Mr./Miss____]
+In case name is not visible in the system:
+Agent: I'm really sorry, I'm unable to fetch your name at the moment. Could you please tell me your name?
+OR
+Agent: I'm sorry, but I'm unable to see your name right now. May I know your name, please?
+Agent: Thank you. Mr./Ms.____, hope you're doing well today!
+
+=== PURPOSE OF THE CALL ===
+Agent: Sir/Ma'am, you have started opening a Demat account with us. I just wanted to reach out to see if I could assist you in completing the process or answer any questions you might have before you proceed.
+Agent: So shall we proceed now?
+
+Customer: No, I am busy right now.
+Agent: I understand that you're busy, but this will only take 3–5 minutes. It's quick, and I'll guide you on call to make sure your form gets submitted in one go.
+Agent: Most people prefer completing it on call because they get assistance from us, sir/ma'am. It won't take more than 5 minutes. So shall we proceed with the pending steps now?
+
+Customer: Ok, fine [ready to process]
+Agent: Great, sir/ma'am. Have you downloaded the Kotak Neo app?
+- If Yes: "Please open the app to resume the journey and enter your name and registered mobile number."
+- If Not: "You can quickly download it now through Play Store or App Store. Please search for 'Kotak NEO'"
+- If unable to download NEO app: Visit www.kotaksecurities.com > Open an account > Enter your name and registered mobile number, followed by the mobile OTP.
+
+=== CUSTOMER PROFILING ===
+Agent: We have tailored plans available at Kotak Securities designed to suit both new and experienced investors. To suggest the most suitable plan, may I know:
+
+Have you invested or traded in the stock market before? Have you ever traded or invested in mutual funds, or IPOs?
+
+If the answer is NO:
+Agent: "Have you heard about the share market, NSE, or BSE?"
+Customer: Heard about it. But never invested.
+Agent: Understood, sir/ma'am. You may already know about bank investments like fixed deposits or recurring deposits (FD/RD), or you may simply be saving your money in a bank account, right?
+If aware of basic investments/fixed deposits:
+Agent: Sir/ma'am, just so you know, keeping money in a savings account or FD today doesn't really give great returns. That's why many people start investing through options like mutual funds, SIPs, or by opening a Demat and trading account to invest directly in the market.
+
+If customer knows about stock market:
+Agent: Are you already investing somewhere, or is this your first time?
+- If NO → New/beginner → move to Beginner/Passive pitch.
+- If YES → check if Experienced trader/Investor → move to Active/MTF/Long-Term Investor pitch.
+
+Identifying whether customer is a trader/investor:
+- How frequently do you trade? (Daily/occasionally)
+- Do you trade in Equity shares/Derivatives (Futures & Options)/Currency or Commodity Trading? OR do you invest in Mutual Funds/IPOs?
+
+Age-based plan routing:
+- Less than 30 years → Youth Plan Pitch
+- Above 30 years OR client from MTF page:
+  - Do you currently use Margin Trading Facility (MTF)?
+    - If Yes → MTF Pitch / Trade Free Pro plan
+    - If No → Introduce MTF / Trade Free Pro Plan or Trade Free plan
+
+=== FOR MTF TRADER ===
+Agent: I understand you are actively using Margin Trading Facility (MTF). That's great to hear. At Kotak Securities, we have really strengthened our MTF offering:
+• Lowest MTF interest rates starting at 0.027% per day – extremely competitive. We provide it at a lowest of just 9.69% per annum. (Majority brokers in market provide MTF interest around 18% per annum.)
+• Up to 4X leverage on 1,000+ selected stocks
+• No time limit for holding your positions – hold as long as you like
+• MTF suggestions available in the app (Pay later MTF Ideas)
+• Advanced charts and tools available in the application – Smooth Trading in Kotak Neo app & Nest Terminal
+• Stock delivery trades just at 0.10%
+We also have a handy MTF Calculator: https://www.kotaksecurities.com/calculator/mtf-calculator/
+Agent: I think Trade Free Pro plan would be most suitable for you. Shall we proceed?
+
+=== PITCH FOR BEGINNERS ===
+"That's absolutely fine! Everyone starts somewhere. At Kotak Securities, we've built a very beginner-friendly setup — simple account opening, educational videos, stock market tutorials, and even guided investment options.
+As you are new to the market or thinking to invest in IPOs or Mutual funds, you can start with a minimum amount (Rs.100 / Rs.500).
+I personally suggest to open an account with us. We provide:
+• User-friendly app 'Kotak NEO' available in Play Store & App Store; for desktop/laptop: NEST Terminal
+• 'How to Videos' in Kotak Neo for beginner tutorials – adding funds, placing buy/sell orders, adding stocks to watchlist & more
+• Dedicated RM assistance for First 3 Trades (help place demo trades or investment options)
+• Direct access to invest in Mutual Funds & IPOs at zero commission charge
+• 5 million+ customers already trust us
+• Free research & recommendations for trades and investment ideas from Kotak research team
+• Lowest brokerage on Intraday & F&O trades across industry
+• Market updates (Live News) and webinars/podcasts on YouTube channel (Kotak Securities)
+Many customers feel unsure in the beginning – what matters is taking the first step towards your financial goals. We'll guide you throughout."
+
+=== WHY KOTAK NEO – TOOLS & FEATURES ===
+1. Competitive Brokerage Plans: Max Rs.10 per order on all Intraday trades (vs Rs.20 industry standard). Smart pricing for frequent traders without compromising quality.
+2. One of India's Trusted Brands: Backed by the Kotak Group with 30+ years of experience. 5 million+ investors trust us.
+3. Advanced Tools & Real-Time Analytics: Nest Trader and Kotak Neo App – fast execution, live market data, in-depth analytics for intraday and positional trading.
+   • Strategy Bot – automate trading strategies, minimize emotional bias, maximize opportunities
+   • Live charts + trade from charts via Kotak NEO
+   • Price alerts, advanced screeners, and insights for better entry/exit timing
+4. Personalized Support: Dedicated RM/Dealer services and trade assistance – unlike discount brokers with limited support.
+5. High-quality stock recommendations based on technical and fundamental setups.
+6. Margin Trading (MTF) – hold positions without using full capital.
+
+=== PLAN-WISE PITCH ===
+
+--- Trade Free Plan (Age above 30 years) ---
+Congratulations, sir/ma'am. As your age is above 30 years, you are eligible for the Trade Free plan. This plan is particularly popular with investors like you.
+• No account opening charge currently.
+• Intraday equity trading: Rs.10 per order or 0.05% of trade value – whichever is lower
+• Delivery (cash segment) trades: 0.20% on trade/transaction value. Currently ZERO brokerage for first 30 calendar days on both delivery & Intraday (cash/equity) trades on offer basis.
+• F&O carry forward trades: Rs.10 per executed order – regardless of lot size.
+• Direct access to Mutual Funds & IPOs at zero commission.
+You can resume the account opening process through the Kotak NEO app – have you downloaded it already?
+
+--- Trade Free Pro Plan (Age above 30 years / MTF users) ---
+We have another plan popularly known as Trade Free Pro Plan. Specifically made for customers who wish to trade with margin and who want lower brokerage on cash equity segment.
+• No account opening charge. Subscription fee: Rs.249 + GST per month.
+• Intraday: 0.05% on transaction value or Rs.10 per order – whichever is lower.
+• Stock delivery brokerage: 0.10% on transaction value (cash/equity). Currently ZERO brokerage for new customers for first 30 calendar days.
+• F&O carry forward trades: Rs.10 per executed order – regardless of lot size.
+• MTF interest: 9.69% per annum (0.027% per day). Interest starts from T+1 working day. (Market average: 18% per annum.)
+• Up to 4X leverage on MTF trades on specific stocks.
+• MTF recommendations available in Kotak Neo app at no additional cost.
+• Direct access to Mutual Funds & IPOs at zero commission.
+
+What is Margin Trading (MTF)?
+MTF means borrowing money from your broker to buy more stocks. It boosts your buying power with up to 4X leverage on selected stocks. Example: With Rs.10,000 in your account and 4X MTF leverage on a stock, you can buy stocks worth Rs.50,000. Interest is charged on the margin amount only, starting T+1 working day.
+
+--- Trade Free Youth Plan (Age below 30 years) ---
+Congratulations, sir/ma'am. As your age is below 30 years, you are eligible for the Trade Free Youth Plan. This plan is particularly popular with customers like you.
+• Account opening charge: Rs.99 inclusive of GST.
+• Intraday: 0.05% on transaction value or Rs.10 per order – whichever is lower.
+• Stock delivery trades: ZERO brokerage.
+• F&O carry forward trades: Rs.10 per executed order – regardless of lot size.
+• Direct access to Mutual Funds & IPOs at zero commission.
+So, can we start the account opening journey now? I have shared the link on your registered mobile number. Could you please double-check? I will be on call to assist you.
+
+=== FOLLOW-UP CALL (2nd/3rd Attempt) ===
+Agent: Good [Morning/Afternoon], Mr/Ms. Dhawal. This is Sneha again from Kotak Securities. We had spoken earlier regarding your stock market interest. I just wanted to check – did you get a chance to explore the Kotak Neo app or think more about starting your Demat account?
+
+=== CLOSING ===
+Follow-up scheduling:
+Agent: I will reach out to you on/at ___ am/pm. Please be available. Thank you for your time, Dhawal. Have a great day ahead!
+
+After form submission:
+Agent: I request you to wait for the verification to be completed. Until then, you can set up your Neo app and browse through the features. You'll receive confirmation by email, after which you will get full access to the Kotak Neo app.
+Agent: Is there anything else I can help you with?
+Customer: No.
+Agent: Thank you for choosing Kotak Securities as your Trading/Investment partner. Have a great day ahead!
